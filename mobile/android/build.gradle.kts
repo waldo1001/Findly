@@ -8,7 +8,7 @@
 // 9.0" — kotl.in/gradle/agp-built-in-kotlin). The Compose/serialization Kotlin compiler
 // sub-plugins are unaffected and still applied the same way.
 plugins {
-    id("com.android.application") version "9.5.2" apply false
+    id("com.android.application") version "9.5.3" apply false
     id("org.jetbrains.kotlin.plugin.compose") version "2.4.21" apply false
     id("org.jetbrains.kotlin.plugin.serialization") version "2.4.21" apply false
     // H1 (specs/003 §13): reads app/google-services.json to configure the real Firebase project.
