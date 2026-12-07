@@ -236,7 +236,7 @@ dependencies {
     // lock's authenticator. 1.1.0 is the latest *stable* release (1.2.x/1.4.x are alpha only as of
     // this check); Google Maven, no transitive network access. New dependency - security review
     // dependency audit.
-    implementation("androidx.biometric:biometric:1.1.0")
+    implementation("androidx.biometric:biometric:1.4.0")
 
     implementation("androidx.core:core-ktx:1.19.1")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.11.0")
