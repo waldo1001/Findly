@@ -375,7 +375,7 @@ dependencies {
     //
     // 9.0.1 (Dependabot #28): 9.0.0's only breaking change swaps the transitive android-maps-ktx
     // for android-maps-utils; nothing in app/src imports maps-ktx directly.
-    implementation("com.google.maps.android:maps-compose:9.0.1")
+    implementation("com.google.maps.android:maps-compose:10.0.0")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
