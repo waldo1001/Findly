@@ -230,7 +230,7 @@ dependencies {
     // MainActivity's registerForActivityResult usage. The direct dependency below still wins the
     // highest-version resolution over that 1.1.0 pin, so the lint check stays satisfied (verified by
     // lintDebug). 1.8.9 is the latest stable release (1.9.0 is still alpha/rc).
-    implementation("androidx.fragment:fragment:1.9.1")
+    implementation("androidx.fragment:fragment:1.9.2")
 
     // A63 (specs/010 section 1.4): BiometricPrompt with BIOMETRIC_WEAK or DEVICE_CREDENTIAL, the app
     // lock's authenticator. 1.1.0 is the latest *stable* release (1.2.x/1.4.x are alpha only as of
@@ -238,7 +238,7 @@ dependencies {
     // dependency audit.
     implementation("androidx.biometric:biometric:1.4.0")
 
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.11.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.11.0")
