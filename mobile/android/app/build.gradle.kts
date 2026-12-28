@@ -322,7 +322,7 @@ dependencies {
     // join code to a third party (a networked QR-image service would be a spec violation); the
     // only new dependency this task adds (see ui/groups/GroupQrCodeGenerator.kt's doc for the full
     // justification, reviewed per docs/security-review-checklist.md §4).
-    implementation("com.google.zxing:core:3.5.4")
+    implementation("com.google.zxing:core:3.6.0")
 
     // A12/A16 (specs/003-android-client.md §12): the real Google Maps tile renderer behind the
     // MapRenderer seam (GoogleMapRenderer replaces PlaceholderMapRenderer at AppContainer's
